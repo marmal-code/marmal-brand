@@ -1,0 +1,1330 @@
+{
+ "format": "brand-hub",
+ "version": 1,
+ "brand": {
+  "name": "KOSTKA holding",
+  "slug": "kostka-holding",
+  "intro": "KOSTKA holding je mateřská společnost skupiny KOSTKA: strategické investice a správa portfolia firem KOSTKA stav, development, plus a invest. Brand manuál 1.0 z prosince 2026 zastřešuje celou skupinu.\nVše je tu vždy v aktuální verzi.",
+  "hero_bg": "#F3F4EE",
+  "contact_name": "Martin Malý · MarMal.cz",
+  "contact_note": "Potřebujete nový podklad? Ozvu se do 2 pracovních dnů.",
+  "contact_phone": "+420 724 257 563",
+  "contact_email": "martin@marmal.cz",
+  "public_links": true,
+  "brand_fonts": true
+ },
+ "texts": {
+  "logo": "## Značka a skupina\nKOSTKA holding a.s. je mateřská společnost skupiny KOSTKA. Zaměřuje se na strategické investice a správu portfolia dceřiných společností, které spolu pokrývají celou cestu projektu: od pozemku přes financování a výstavbu až po správu hotového domu. Motto: **S hrdostí a pokorou**. Slovo KOSTKA se píše vždy verzálkami: je to značka, ne příjmení.\n\n## Části loga\nLogo holdingu skládá **symbol závorek**, slovo **KOSTKA**, podnázev **holding** a **řadu čtyř kostiček**. Kostičky v barvách firem říkají, že holding stojí za celou skupinou. Pořadí je pevné a závazné: stav {#0083A9}, development {#ECB116}, plus {#00A956}, invest {#B60F25}.\n\nHolding má černé logo. Barevný symbol patří firmám skupiny, holding ho nepoužívá.\n\n## Varianty\n| Skladba | Použití |\n|---|---|\n| Vodorovné (primární) | Web, dopisy, vizitky, investorské materiály, bannery |\n| Vertikální | Profilové obrázky, roll-upy, čtvercové plochy, mezera mezi symbolem a textem 2x |\n| Jednořádkové | Patičky webů skupiny, podpisový pruh, úzké bannery |\n\nKostičky jsou pevnou součástí každé skladby. Bez nich se smí použít jen samotný symbol.\n\n## Konstrukce\nVšechny rozměry vycházejí z jedné jednotky **x**: tloušťky závorky. Symbol je čtverec 5x, slovo KOSTKA je vysoké 3x a od symbolu odsazené 2x, malá písmena podnázvu 1,5x pod mezerou 1x. Kostičky mají stranu 0,58x a stejnou mezeru, poslední končí na pravé hraně písmene A, horní hranou sedí na výšce malých písmen podnázvu.\n\n## Ochranná zóna\nKolem loga nechte volnou plochu alespoň **2x** na každé straně. U loga širokého 50 mm je x asi 2,4 mm, zóna tedy 5 mm. Na plachtách a bannerech použijte 3x.\n\n## Minimální velikost\nMinimální velikost určují kostičky: pod 1 mm v tisku se slijí.\n\n| Skladba | Tisk | Obrazovka |\n|---|---|---|\n| Vodorovné | 35 mm | 160 px |\n| Vertikální | 24 mm | 110 px |\n| Jednořádkové | 50 mm | 240 px |\n| Jen symbol | od 6 mm | od 24 px |\n\n## Logo na podkladech\n| Podklad | Varianta |\n|---|---|\n| Bílá, vápenná bílá | ✓ plnobarevné |\n| Černá, tmavá fotografie | ✓ na tmavý podklad (od 50 mm a 240 px, karmínová kostička má na černé jen 2,4 : 1) |\n| Gravura, ražba, tmavý textil | ✓ bílé jednobarevné |\n| Černobílý tisk, razítka | ✓ černé jednobarevné |\n| Barvy firem (azurit, jantar, emerald, karmínová) | ✗ barva firmy patří jejímu logu |\n\n## Nesprávné použití\n- Přeházené kostičky nebo jiné barvy kostiček, odstíny ani jiné žluté a červené.\n- Celé logo bez kostiček.\n- Barevný symbol: azurový patří KOSTKA stav, holding je černý.\n- Deformace, logo se zvětšuje jen poměrově.\n- Logo na ploše v barvě firmy.\n- Pátá kostička pro projekt nebo další firmu.\n- Černé logo na tmavém podkladu.",
+  "barvy": "Holding stojí na **černé, bílé a vápenné bílé**. Čtyři barvy firem nese řada kostiček a panely, kde se mluví o konkrétní firmě. Barvy firem jsou převzaté z jejich manuálů a barevných listů.\n\nČerná #231F20 je hodnota pro obrazovku, v tisku je vždy jen K (0 · 0 · 0 · 100). CMYK investiční karmínové je převod přes profil Coated FOGRA39. Pantone u karmínové a emeraldu zatím není určený.\n\n## Barvy firem\n| Firma | Barva |\n|---|---|\n| KOSTKA stav | {#0083A9} Stavební azurit #0083A9 |\n| KOSTKA development | {#ECB116} Developerský jantar #ECB116 |\n| KOSTKA plus | {#00A956} Facility emerald #00A956 |\n| KOSTKA invest | {#B60F25} Investiční karmínová #B60F25 |\n\n## Poměr ploch\n| Barva | Podíl |\n|---|---|\n| {#FFFFFF} Bílá a {#F3F4EE} vápenná bílá | 60 % |\n| {#231F20} Černá | 30 % |\n| Barvy firem dohromady | 10 % |\n\nVýjimkou jsou snímky prezentace a příspěvky věnované jedné firmě: tam patří její barva na panel.\n\n## Kombinace a kontrast\nText musí mít vůči podkladu kontrast alespoň **4,5 : 1**. Velkým nadpisům a číslům (od 24 px, tučně od 19 px) stačí 3 : 1.\n\n| Kombinace | Kontrast | Použití |\n|---|---|---|\n| Černá na bílé | 16,3 : 1 · AA | běžný text, tabulky, dopisy |\n| Bílá na {#231F20} černé | 16,3 : 1 · AA | pásy, panely, patička, titulní snímek |\n| Černá na {#F3F4EE} vápenné | 14,7 : 1 · AA | plochy prezentace a webu |\n| {#666666} Betonová šedá na bílé | 5,7 : 1 · AA | popisky, patičky, vedlejší text |\n| {#ECB116} Jantar na černé | 8,4 : 1 · AA | čísla a nadpisy u textu o KOSTKA development |\n| {#00A956} Emerald na černé | 5,3 : 1 · AA | čísla u textu o KOSTKA plus |\n| Bílá na {#B60F25} karmínové | 6,8 : 1 · AA | panel KOSTKA invest |\n| Černá na {#ECB116} jantaru | 8,4 : 1 · AA | panel KOSTKA development, bílá na jantaru nikdy |\n| Bílá na {#0083A9} azuritu | 4,4 : 1 · velký text | panel KOSTKA stav, drobný text od 7,5 pt SemiBold |\n| Bílá na {#00A956} emeraldu | 3,1 : 1 · velký text | panel KOSTKA plus, jen velký text a čísla |\n| {#0083A9} Azurit na černé | 3,7 : 1 · velký text | jen velká čísla |\n| {#B60F25} Karmínová na černé | 2,4 : 1 · ne | nepoužívat pro text, jen kostička v logu |",
+  "typografie": "Holding používá stejná písma jako celá skupina: **KOSTKA Heading** na nadpisy a čísla, **KOSTKA Sans** na všechen ostatní text. Obě jsou odvozená z písem s licencí SIL OFL 1.1 (Roboto a IBM Plex Sans) a smí se volně vkládat do webů i dokumentů.\n\n## Typografická škála\n| Úroveň | Písmo a řez | Web | Tisk | Prezentace 1920 px |\n|---|---|---|---|---|\n| H1 | Heading Black, verzálky u titulků | 44–64 px | 36–48 pt | 96 px |\n| H2 | Heading Bold | 32–40 px | 22–26 pt | 64 px |\n| H3 | Heading Bold | 24 px | 14–16 pt | 40 px |\n| Velké číslo | Heading Black, popisek Sans | 48–64 px | 28–36 pt | 96–120 px |\n| Perex | Sans Light | 20 px / 1,55 | 12 pt | 32 px |\n| Text | Sans Regular | 16–18 px / 1,6 | 9,5–10 pt | 26–28 px |\n| Štítek | Sans SemiBold, verzálky, prostrkání 8 % | 12 px | 7 pt | 20 px |\n\n## Zásady\n- Maximálně dvě písma: Heading a Sans.\n- Verzálky jen u krátkých titulků a štítků.\n- Čísla a částky vždy Heading Black, jednotka a popisek Sans.\n- Řádek textu 50–75 znaků.\n\n## Náhradní písma\n- E-mail a Word bez instalace písem: Arial.\n- Nadpisy v Office bez KOSTKA Heading: Arial Black.\n- Playfair Display, Source Sans 3 ani Roboto se v materiálech holdingu nepoužívají. Investorskou prezentaci převést na písma skupiny.",
+  "ikony": "Ikony holdingu mají stejnou stavbu jako ikony KOSTKA stav: **levá závorka loga a piktogram** v mřížce 48 × 48 px s tahem 4 px. Závorka i piktogram jsou černé.\n\n## Tři sady\n- **Co holding dělá:** strategické investice, správa portfolia, strategická podpora, finanční zdroje, odborné znalosti, lidé.\n- **Systém KOSTKA:** KOSTKA development (razítko na dokumentu), KOSTKA invest (peníze), KOSTKA stav (okno kabiny bagru), KOSTKA plus (klíč), projektová společnost, skupina KOSTKA. Nesou jednu plnou čtvercovou plochu v barvě firmy, jako kostička v logu.\n- **Jak v KOSTCE fungujeme:** řemeslo je základ, zkoušíme nové, řešení ne výmluvy, otevřená komunikace, férové jednání, odpovědnost.\n\n## Stavba ikony\n- Mřížka 48 × 48 px, krok 8 px. Závorka 16 × 40 px, rameno 8 px.\n- Piktogram v poli 24 × 40 px vpravo od závorky, tah 4 px, rovné konce a ostré rohy.\n- Plná plocha v barvě firmy jen u ikon systému KOSTKA. Ostatní ikony jsou celé černé.\n- Na černé: bílá závorka i piktogram, barevná plocha zůstává.\n- Web 32–96 px, tisk od 8 mm.\n\n## Provozní ikony\nSpolečné celé skupině: 24 × 24 px, tah 2 px, bez závorky. „Dál“ ukazuje pravá závorka, šipky se nepoužívají.",
+  "web": "## Ikona webu\nČerný symbol holdingu na bílé, PNG 512 × 512 px.\n\n## Řada kostiček\nPodpis skupiny v pásech, na obálkách a v patičkách webů. Vždy všechny čtyři, v pořadí stav, development, plus, invest. Strana kostičky nejméně 1 mm nebo 4 px. Jednobarevně jen tam, kde nejde tisknout barvy.\n\n## Kostka skupiny\nIlustrace systému KOSTKA (Development v KOSTCE) pro investory, web holdingu a prezentace. Na materiálech jednotlivých firem se nepoužívá.\n\n## Patička webů skupiny\nStejný černý pruh na webech holdingu a všech firem: jednořádkové logo holdingu na tmavý podklad a odkazy na weby firem v pořadí kostiček, každý s kostičkou v barvě firmy.",
+  "site": "Holding na sítích ukazuje skupinu jako celek: projekty, firmy a lidi. Příspěvky používají černý panel, řadu kostiček a ořezanou závorku.\n\n## Formáty\n| Typ | Rozměr | Pravidla |\n|---|---|---|\n| Projekt | 1080 × 1350 px | bílý pruh s logem, vizualizace, černý panel s názvem a údaji |\n| Claim | 1080 × 1350 px | černá, bílá ořezaná závorka, logo na tmavý podklad |\n| Karusel systému KOSTKA | 1080 × 1080 px | jeden snímek na firmu, ikona firmy a její role |\n| Profilový obrázek | 400 × 400 px | bílý symbol na černé, 46 % průměru |\n| Titulní fotka | 1640 × 624 px | vizualizace projektu a řada kostiček |\n\n- Na snímku věnovaném jedné firmě smí být panel v její barvě.\n- Šipky nahrazuje pravá závorka „dál“.",
+  "tisk": "## Vizitka\n90 × 50 mm, spadávka 3 mm, papír 350 g matný.\n- **Líc:** černá K 100, bílá ořezaná závorka t = 7 mm u levého okraje, jméno KOSTKA Heading Bold 10 pt s příjmením verzálkami, údaje KOSTKA Sans Light 7 pt bíle, QR kód s vizitkou vCard.\n- **Rub:** bílý, vodorovné logo šířky 30 mm, adresa KOSTKA Sans Light 7 pt, pravá závorka černá.\n- Zaměstnanci firem mají vizitky své firmy, holding jen vedení a investiční tým. Bez DIČ a bankovního spojení.\n\n## Investorská prezentace\n16 : 9, 1920 × 1080 px, export PDF. Pět typů snímků: titulní (černá, logo na tmavý podklad), claim (vizualizace ztmavená na 55 %, titulek Heading Black verzálkami), firma (logo firmy vlevo, panel v barvě firmy vpravo), projekt (vápenná bílá, vizualizace, štítky stav · typ · místo, tři čísla) a závěr (kontakt holdingu, řada kostiček).\n- Okraje 7 % šířky, nadpis KOSTKA Heading Black 64–96 px, text KOSTKA Sans 26–28 px, čísla 96 px.\n- Pořadí firem: holding, stav, development, plus, invest.\n- Jen čísla potvrzená holdingem.\n\n## Bannery a billboard\n| Formát | Rozměr | Pravidla |\n|---|---|---|\n| Billboard | 510 × 240 cm | černá plocha 42 %, vizualizace 58 %, claim „Budoucnost je v KOSTCE“, logo na tmavý podklad šířky 130 cm |\n| Sponzorský banner | 600 × 90 cm | jen logo na bílé, šířka 216 cm, zóna 3x |\n| Banner skupiny | 600 × 90 cm | logo holdingu vlevo, loga firem v pořadí kostiček, symboly stejně vysoké |\n\nPlachty PVC 510 g s UV ochranou, omyvatelné, bílý podklad. Na sponzorském banneru žádné kontakty ani nabídky, jen značka.",
+  "kancelar": "## E-mailový podpis\nŠířka nejvýš 560 px, písmo Arial (jméno 16 px Bold, text 13–14 px). Logo jako PNG 260 × 90 px zobrazené na 130 × 45 px z veřejné adresy kostka-holding.cz/wp-content/uploads/podpis/. Pod logem řádek „Skupina KOSTKA: stav · development · plus · invest“ se čtyřmi kostičkami 8 px. Jen tabulky a vložené styly, bez bankovního účtu a bez sloganů.\n\n## Hlavičkový papír\nA4, logo vodorovné šířky 40 mm vpravo nahoře, okraje levý 25 mm, pravý 12 mm. Text Arial 10 pt / 1,5 v Office, KOSTKA Sans při grafické sazbě. Patička KOSTKA Sans 7 pt v betonové šedé se závorkou v černé 20 % u levého okraje:\n\n**KOSTKA Holding a.s.** · Ve Štědrém 198, 273 62 Družec · IČO 14324865 · zapsaná v obchodním rejstříku vedeném Městským soudem v Praze, oddíl B, vložka 27141 · +420 777 700 942 · info@kostka-holding.cz · www.kostka-holding.cz\n\nDIČ jen tehdy, je-li holding plátcem DPH. Další strany bez loga, jen s patičkou.\n\n## Zápis údajů\n| Údaj | Správně |\n|---|---|\n| Značka | KOSTKA holding (ne „Kostka Holding“) |\n| Úřední název | KOSTKA Holding a.s. (podle obchodního rejstříku, jen v patičkách a smlouvách) |\n| Firmy skupiny | KOSTKA stav, KOSTKA development, KOSTKA plus, KOSTKA invest, vždy v tomto pořadí |\n| Motto | S hrdostí a pokorou |\n| Claim | Budoucnost je v KOSTCE (billboardy, investoři) |\n| Sídlo | Ve Štědrém 198, 273 62 Družec, i pro investory |\n| IČO | 14324865 |\n| Telefon | +420 777 700 942 |\n| E-mail | info@kostka-holding.cz |\n| Web | www.kostka-holding.cz v tisku, kostka-holding.cz na webu |\n| Částky | 750 mil. Kč, ne „mil. CZK“ |",
+  "pravidla": "## Systém KOSTKA\nHolding drží proces projektu pevně v rukou. Každá firma skupiny má svou roli a svou barvu a v logu holdingu ji zastupuje jedna kostička.\n\n| Firma | Role |\n|---|---|\n| {#231F20} KOSTKA holding | mateřská společnost: strategie, kapitál a sdílené know-how |\n| {#0083A9} KOSTKA stav | generální dodavatel: samotná výstavba, termíny a náklady |\n| {#ECB116} KOSTKA development | vyhledává příležitosti, připravuje projekty, dokumentaci a inženýring |\n| {#00A956} KOSTKA plus | správa nemovitostí, aby hodnota domu neklesala |\n| {#B60F25} KOSTKA invest | kapitál a financování, prostor pro investory |\n| {#A7A5A6} Projektové společnosti | jedna na každý projekt, s vlastní značkou |\n\nFirmy mají společné závorky symbolu, slovo KOSTKA, písma KOSTKA Heading a KOSTKA Sans, černou, bílou a betonovou šedou, pásy s ořezanou závorkou a provozní ikony. Liší se jednou barvou firmy. Holding je černý a jeho poznávacím znamením je řada čtyř kostiček.\n\n## Grafické prvky\n- **Řada kostiček:** podpis skupiny, strana nejméně 1 mm nebo 4 px.\n- **Kostka skupiny:** ilustrace systému pro investory a web holdingu, ne na materiálech firem.\n- **Černý pás se závorkou:** otevírá kapitoly, bannery a hlavičky, ořezaná bílá závorka vlevo, řada kostiček vpravo.\n- **Černý panel přes vizualizaci:** název a údaje projektu u dolního okraje, nejvýš 70 % šířky.\n- **Panel firmy:** plocha v barvě firmy s čísly, jen na snímcích a příspěvcích věnovaných té firmě.\n- **Velké číslo:** KOSTKA Heading Black s popiskem KOSTKA Sans, jen ověřená čísla.\n\n## Vizualizace a fotografie\nHolding ukazuje výsledky celé skupiny: vizualizace a fotografie projektů, stavby KOSTKA stav a lidi. Vizualizace vždy s popiskem „Vizualizace“.\n- **Ano:** skutečné projekty a stavby, denní světlo, rovné svislice, portréty v pracovním prostředí. Tváří holdingu je Petr Kostka, za KOSTKA development Pavel Tomáš.\n- **Ne:** fotobanka místo vlastních projektů, barevné filtry a vinětace, vizualizace bez popisku, text přes rušnou část snímku bez panelu.\n\n## Holding na materiálech skupiny\nFirmy a projekty mají vlastní značky. Holding se na nich podepisuje tiše a vždy stejně.\n- **Materiály firem:** na webu patička skupiny, v e-mailovém podpisu řádek „Skupina KOSTKA“ s kostičkami. Na tiskoviny firem se logo holdingu nedává.\n- **Materiály projektů:** podpisový pruh podle manuálu KOSTKA development (Developer, Generální dodavatel, Prodej). Logo holdingu jen v investorských materiálech projektu.\n- **Materiály holdingu:** loga firem v pořadí kostiček a se stejnou výškou symbolu. Projektové společnosti jako text nebo značka projektu, nikdy jako pátá kostička."
+ },
+ "colors": [
+  {
+   "name": "Černá",
+   "hex": "#231F20",
+   "cmyk": "0 · 0 · 0 · 100",
+   "pantone": "Black C",
+   "role": "Barva holdingu",
+   "usage": "Symbol, slovo KOSTKA a podnázev, pásy, panely a běžný text. #231F20 je hodnota pro obrazovku, tisk vždy jen K.",
+   "tints": true
+  },
+  {
+   "name": "Bílá",
+   "hex": "#FFFFFF",
+   "cmyk": "0 · 0 · 0 · 0",
+   "pantone": "",
+   "role": "Podklad",
+   "usage": "Plochy a vzduch (s vápennou bílou 60 % plochy), logo na tmavý podklad.",
+   "tints": false
+  },
+  {
+   "name": "Vápenná bílá",
+   "hex": "#F3F4EE",
+   "cmyk": "5 · 4 · 7 · 0",
+   "pantone": "",
+   "role": "Plochy",
+   "usage": "Plochy investorské prezentace, boxy na webu, obálky.",
+   "tints": false
+  },
+  {
+   "name": "Stavební azurit",
+   "hex": "#0083A9",
+   "cmyk": "100 · 5 · 14 · 17",
+   "pantone": "314 EC",
+   "role": "Barva firmy · KOSTKA stav",
+   "usage": "Kostička v logu a panel KOSTKA stav. V materiálech holdingu jen v řadě kostiček nebo u textu o KOSTKA stav.",
+   "tints": false
+  },
+  {
+   "name": "Developerský jantar",
+   "hex": "#ECB116",
+   "cmyk": "3 · 30 · 96 · 7",
+   "pantone": "7409 C",
+   "role": "Barva firmy · KOSTKA development",
+   "usage": "Kostička v logu a panel KOSTKA development. Text na jantaru vždy černý.",
+   "tints": false
+  },
+  {
+   "name": "Facility emerald",
+   "hex": "#00A956",
+   "cmyk": "81 · 0 · 87 · 2",
+   "pantone": "",
+   "role": "Barva firmy · KOSTKA plus",
+   "usage": "Kostička v logu a panel KOSTKA plus. Bílý text jen velký (3,1 : 1).",
+   "tints": false
+  },
+  {
+   "name": "Investiční karmínová",
+   "hex": "#B60F25",
+   "cmyk": "0 · 99 · 83 · 24",
+   "pantone": "",
+   "role": "Barva firmy · KOSTKA invest",
+   "usage": "Kostička v logu a panel KOSTKA invest, bílý text 6,8 : 1. CMYK je převod FOGRA39, Pantone zatím neurčený.",
+   "tints": false
+  },
+  {
+   "name": "Betonová šedá",
+   "hex": "#666666",
+   "cmyk": "0 · 0 · 0 · 75",
+   "pantone": "",
+   "role": "Doplňková · vedlejší text",
+   "usage": "Patičky, popisky, linky. Společná pro celou skupinu, na bílé 5,7 : 1.",
+   "tints": false
+  },
+  {
+   "name": "Šedá projektů",
+   "hex": "#A7A5A6",
+   "cmyk": "0 · 0 · 0 · 40",
+   "pantone": "",
+   "role": "Doplňková · projekty",
+   "usage": "Projektové společnosti v grafice skupiny, ne pro text.",
+   "tints": false
+  },
+  {
+   "name": "Černá 20 %",
+   "hex": "#D3D2D2",
+   "cmyk": "0 · 0 · 0 · 20",
+   "pantone": "",
+   "role": "Doplňková · linky",
+   "usage": "Závorka na hlavičkovém papíře, tabulky, oddělovače.",
+   "tints": false
+  }
+ ],
+ "items": [
+  {
+   "section": "logo",
+   "slug": "logo-primarni",
+   "title": "Vodorovné · plnobarevné",
+   "description": "Primární logo. Web, dopisy, vizitky, investorské materiály, bannery. Symbol a text černé, kostičky v barvách firem. Na bílou a vápennou bílou, základní varianta.",
+   "specs": "SVG na křivkách, PNG 3000 × 1032 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": true,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-primarni-plnobarevne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-plnobarevne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-plnobarevne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-negativ",
+   "title": "Vodorovné · na tmavý podklad",
+   "description": "Primární logo. Web, dopisy, vizitky, investorské materiály, bannery. Symbol a text bílé, kostičky barevné. Na černou a klidnou tmavou část fotografie: titulní snímek prezentace, patička webu, billboard. Od 50 mm a 240 px.",
+   "specs": "SVG na křivkách, PNG 3000 × 1032 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": true,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-primarni-na-tmavy-podklad.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-na-tmavy-podklad.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-na-tmavy-podklad.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-inverzni",
+   "title": "Vodorovné · bílé",
+   "description": "Primární logo. Web, dopisy, vizitky, investorské materiály, bannery. Celé logo bílé včetně kostiček. Gravura, ražba, tmavý textil a malé logo na černé, kde by barevné kostičky zanikly.",
+   "specs": "SVG na křivkách, PNG 3000 × 1032 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-primarni-bile.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-bile.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-bile.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-jednobarevne",
+   "title": "Vodorovné · černé",
+   "description": "Primární logo. Web, dopisy, vizitky, investorské materiály, bannery. Celé logo černé včetně kostiček. Černobílý tisk, razítka, jednobarevná inzerce, potisk světlého textilu.",
+   "specs": "SVG na křivkách, PNG 3000 × 1032 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-primarni-cerne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-cerne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-primarni-cerne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-vertikalni",
+   "title": "Vertikální · plnobarevné",
+   "description": "Sekundární logo. Profilové obrázky, roll-upy, čtvercové plochy, titulní snímek prezentace na výšku. Symbol a text černé, kostičky v barvách firem. Na bílou a vápennou bílou, základní varianta.",
+   "specs": "SVG na křivkách, PNG 2000 × 1926 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-plnobarevne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-plnobarevne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-plnobarevne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-vertikalni-tmavy-podklad",
+   "title": "Vertikální · na tmavý podklad",
+   "description": "Sekundární logo. Profilové obrázky, roll-upy, čtvercové plochy, titulní snímek prezentace na výšku. Symbol a text bílé, kostičky barevné. Na černou a klidnou tmavou část fotografie: titulní snímek prezentace, patička webu, billboard. Od 50 mm a 240 px.",
+   "specs": "SVG na křivkách, PNG 2000 × 1926 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-na-tmavy-podklad.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-na-tmavy-podklad.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-na-tmavy-podklad.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-vertikalni-bile",
+   "title": "Vertikální · bílé",
+   "description": "Sekundární logo. Profilové obrázky, roll-upy, čtvercové plochy, titulní snímek prezentace na výšku. Celé logo bílé včetně kostiček. Gravura, ražba, tmavý textil a malé logo na černé, kde by barevné kostičky zanikly.",
+   "specs": "SVG na křivkách, PNG 2000 × 1926 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-bile.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-bile.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-bile.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-vertikalni-cerne",
+   "title": "Vertikální · černé",
+   "description": "Sekundární logo. Profilové obrázky, roll-upy, čtvercové plochy, titulní snímek prezentace na výšku. Celé logo černé včetně kostiček. Černobílý tisk, razítka, jednobarevná inzerce, potisk světlého textilu.",
+   "specs": "SVG na křivkách, PNG 2000 × 1926 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-cerne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-cerne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-vertikalni-cerne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-jednoradkove",
+   "title": "Jednořádkové · plnobarevné",
+   "description": "Patičky webů skupiny, podpisový pruh, úzké bannery a další nízké plochy. Symbol a text černé, kostičky v barvách firem. Na bílou a vápennou bílou, základní varianta.",
+   "specs": "SVG na křivkách, PNG 3000 × 447 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-plnobarevne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-plnobarevne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-plnobarevne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-jednoradkove-tmavy-podklad",
+   "title": "Jednořádkové · na tmavý podklad",
+   "description": "Patičky webů skupiny, podpisový pruh, úzké bannery a další nízké plochy. Symbol a text bílé, kostičky barevné. Na černou a klidnou tmavou část fotografie: titulní snímek prezentace, patička webu, billboard. Od 50 mm a 240 px.",
+   "specs": "SVG na křivkách, PNG 3000 × 447 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-na-tmavy-podklad.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-na-tmavy-podklad.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-na-tmavy-podklad.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-jednoradkove-bile",
+   "title": "Jednořádkové · bílé",
+   "description": "Patičky webů skupiny, podpisový pruh, úzké bannery a další nízké plochy. Celé logo bílé včetně kostiček. Gravura, ražba, tmavý textil a malé logo na černé, kde by barevné kostičky zanikly.",
+   "specs": "SVG na křivkách, PNG 3000 × 447 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-bile.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-bile.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-bile.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "logo-jednoradkove-cerne",
+   "title": "Jednořádkové · černé",
+   "description": "Patičky webů skupiny, podpisový pruh, úzké bannery a další nízké plochy. Celé logo černé včetně kostiček. Černobílý tisk, razítka, jednobarevná inzerce, potisk světlého textilu.",
+   "specs": "SVG na křivkách, PNG 3000 × 447 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-cerne.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-cerne.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/logo-kostka-holding-jednoradkove-cerne.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "symbol",
+   "title": "Symbol · černý",
+   "description": "Samotné závorky holdingu na bílé a vápenné bílé. Ikona webu, střed QR kódu, malé plochy, kde se celé logo nevejde. Bez kostiček.",
+   "specs": "SVG na křivkách, PNG 1024 × 1024 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": true,
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "loga/symbol-kostka-holding-cerny.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/symbol-kostka-holding-cerny.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/symbol-kostka-holding-cerny.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "logo",
+   "slug": "symbol-bily",
+   "title": "Symbol · bílý",
+   "description": "Bílé závorky na černé: profilový obrázek, pásy a tmavé plochy.",
+   "specs": "SVG na křivkách, PNG 1024 × 1024 px s průhledností",
+   "tags": "SVG, PNG",
+   "required": false,
+   "preview_bg": "#231F20",
+   "files": [
+    {
+     "path": "loga/symbol-kostka-holding-bily.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "loga/symbol-kostka-holding-bily.png",
+     "label": "PNG"
+    },
+    {
+     "path": "loga/symbol-kostka-holding-bily.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "typografie",
+   "slug": "pismo-nadpisy",
+   "title": "Písmo pro nadpisy",
+   "description": "KOSTKA Heading jen v tučných řezech: Black na H1, velká čísla a verzálkové titulky, Bold na H2–H4, jména a titulky panelů. Nikdy na odstavce.",
+   "specs": "TTF + WOFF2 · Bold 700, Black 900",
+   "tags": "TTF, WOFF2",
+   "required": true,
+   "meta": {
+    "family": "KOSTKA Heading",
+    "weights": "Bold 700, Black 900",
+    "sample": "Budoucnost je v KOSTCE",
+    "google_url": "",
+    "license": "SIL OFL 1.1 · odvozeno z Roboto"
+   },
+   "files": [
+    {
+     "path": "pisma/KOSTKAHeading-Bold.ttf",
+     "label": "TTF Bold"
+    },
+    {
+     "path": "pisma/KOSTKAHeading-Bold.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKAHeading-Black.ttf",
+     "label": "TTF Black"
+    },
+    {
+     "path": "pisma/KOSTKAHeading-Black.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKAHeading-web.zip",
+     "label": "Web WOFF2 + CSS"
+    },
+    {
+     "path": "pisma/OFL-KOSTKA.txt",
+     "label": "Licence OFL"
+    }
+   ]
+  },
+  {
+   "section": "typografie",
+   "slug": "pismo-text",
+   "title": "Písmo pro text",
+   "description": "KOSTKA Sans na všechen ostatní text, jednotně pro celou skupinu KOSTKA: Light perex a údaje na vizitce, Regular běžný text a kontakty, Italic citace, SemiBold štítky, tlačítka a popisky.",
+   "specs": "TTF + WOFF2 · Light až Bold, kurzíva Regular a Bold",
+   "tags": "TTF, WOFF2",
+   "required": true,
+   "meta": {
+    "family": "KOSTKA Sans",
+    "weights": "Light 300, Regular 400, Italic 400, SemiBold 600 (k dispozici Light až Bold, kurzíva Regular a Bold)",
+    "sample": "Aktuálně připravujeme projekty v celkové hodnotě 750 mil. Kč",
+    "google_url": "",
+    "license": "SIL OFL 1.1 · odvozeno z IBM Plex Sans"
+   },
+   "files": [
+    {
+     "path": "pisma/KOSTKASans-Light.ttf",
+     "label": "TTF Light"
+    },
+    {
+     "path": "pisma/KOSTKASans-Light.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-Regular.ttf",
+     "label": "TTF Regular"
+    },
+    {
+     "path": "pisma/KOSTKASans-Regular.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-Italic.ttf",
+     "label": "TTF Italic"
+    },
+    {
+     "path": "pisma/KOSTKASans-Italic.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-Medium.ttf",
+     "label": "TTF Medium"
+    },
+    {
+     "path": "pisma/KOSTKASans-Medium.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-Semibold.ttf",
+     "label": "TTF SemiBold"
+    },
+    {
+     "path": "pisma/KOSTKASans-Semibold.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-Bold.ttf",
+     "label": "TTF Bold"
+    },
+    {
+     "path": "pisma/KOSTKASans-Bold.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-BoldItalic.ttf",
+     "label": "TTF Bold Italic"
+    },
+    {
+     "path": "pisma/KOSTKASans-BoldItalic.woff2",
+     "role": "preview"
+    },
+    {
+     "path": "pisma/KOSTKASans-web.zip",
+     "label": "Web WOFF2 + CSS"
+    },
+    {
+     "path": "pisma/OFL-KOSTKA.txt",
+     "label": "Licence OFL"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-strategicke-investice",
+   "title": "Ikona · Strategické investice",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-strategicke-investice.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-strategicke-investice-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-strategicke-investice.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-strategicke-investice-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-sprava-portfolia",
+   "title": "Ikona · Správa portfolia",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-sprava-portfolia.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-sprava-portfolia-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-sprava-portfolia.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-sprava-portfolia-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-strategicka-podpora",
+   "title": "Ikona · Strategická podpora",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-strategicka-podpora.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-strategicka-podpora-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-strategicka-podpora.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-strategicka-podpora-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-financni-zdroje",
+   "title": "Ikona · Finanční zdroje",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-financni-zdroje.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-financni-zdroje-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-financni-zdroje.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-financni-zdroje-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-odborne-znalosti",
+   "title": "Ikona · Odborné znalosti",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-odborne-znalosti.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-odborne-znalosti-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-odborne-znalosti.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-odborne-znalosti-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-lide",
+   "title": "Ikona · Lidé",
+   "description": "Co holding dělá. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-lide.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-lide-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-lide.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-lide-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-kostka-development",
+   "title": "Ikona · KOSTKA development",
+   "description": "Systém KOSTKA. Černá závorka a piktogram, plná čtvercová plocha v barvě firmy. Tři verze: barevná (na bílou), bílá (na černou, barevná plocha zůstává), černá (jednobarevně).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-kostka-development.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-development-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-development-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-kostka-development.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-development-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-development-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-kostka-invest",
+   "title": "Ikona · KOSTKA invest",
+   "description": "Systém KOSTKA. Černá závorka a piktogram, plná čtvercová plocha v barvě firmy. Tři verze: barevná (na bílou), bílá (na černou, barevná plocha zůstává), černá (jednobarevně).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-kostka-invest.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-invest-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-invest-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-kostka-invest.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-invest-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-invest-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-kostka-stav",
+   "title": "Ikona · KOSTKA stav",
+   "description": "Systém KOSTKA. Černá závorka a piktogram, plná čtvercová plocha v barvě firmy. Tři verze: barevná (na bílou), bílá (na černou, barevná plocha zůstává), černá (jednobarevně).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-kostka-stav.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-stav-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-stav-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-kostka-stav.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-stav-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-stav-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-kostka-plus",
+   "title": "Ikona · KOSTKA plus",
+   "description": "Systém KOSTKA. Černá závorka a piktogram, plná čtvercová plocha v barvě firmy. Tři verze: barevná (na bílou), bílá (na černou, barevná plocha zůstává), černá (jednobarevně).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-kostka-plus.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-plus-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-plus-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-kostka-plus.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-kostka-plus-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-kostka-plus-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-projektova-spolecnost",
+   "title": "Ikona · Projektová společnost",
+   "description": "Systém KOSTKA. Dům se šedou plochou projektu. Tři verze: barevná (na bílou), bílá (na černou), černá (jednobarevně).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-projektova-spolecnost.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-projektova-spolecnost-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-projektova-spolecnost-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-projektova-spolecnost.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-projektova-spolecnost-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-projektova-spolecnost-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-skupina-kostka",
+   "title": "Ikona · Skupina KOSTKA",
+   "description": "Systém KOSTKA. Čtyři kostičky v barvách firem v pořadí stav, development, plus, invest. Tři verze: barevná, bílá, černá.",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-skupina-kostka.svg",
+     "label": "SVG barevná"
+    },
+    {
+     "path": "ikony/ikona-skupina-kostka-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-skupina-kostka-cerna.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-skupina-kostka.webp",
+     "label": "WebP barevná"
+    },
+    {
+     "path": "ikony/ikona-skupina-kostka-bila.webp",
+     "label": "WebP bílá"
+    },
+    {
+     "path": "ikony/ikona-skupina-kostka-cerna.webp",
+     "label": "WebP černá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-remeslo-je-zaklad",
+   "title": "Ikona · Řemeslo je základ",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-remeslo-je-zaklad.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-remeslo-je-zaklad-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-remeslo-je-zaklad.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-remeslo-je-zaklad-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-zkousime-nove",
+   "title": "Ikona · Zkoušíme nové",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-zkousime-nove.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-zkousime-nove-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-zkousime-nove.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-zkousime-nove-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-reseni-ne-vymluvy",
+   "title": "Ikona · Řešení, ne výmluvy",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-reseni-ne-vymluvy.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-reseni-ne-vymluvy-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-reseni-ne-vymluvy.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-reseni-ne-vymluvy-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-otevrena-komunikace",
+   "title": "Ikona · Otevřená komunikace",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-otevrena-komunikace.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-otevrena-komunikace-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-otevrena-komunikace.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-otevrena-komunikace-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-ferove-jednani",
+   "title": "Ikona · Férové jednání",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-ferove-jednani.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-ferove-jednani-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-ferove-jednani.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-ferove-jednani-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "ikona-odpovednost",
+   "title": "Ikona · Odpovědnost",
+   "description": "Jak v KOSTCE fungujeme. Levá závorka loga a piktogram, celé černé. Dvě verze: černá (na bílou), bílá (na černou).",
+   "specs": "SVG 48 × 48 px, mřížka 8 px · web 32–96 px, tisk od 8 mm",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/ikona-odpovednost.svg",
+     "label": "SVG černá"
+    },
+    {
+     "path": "ikony/ikona-odpovednost-bila.svg",
+     "label": "SVG bílá"
+    },
+    {
+     "path": "ikony/ikona-odpovednost.webp",
+     "label": "WebP černá"
+    },
+    {
+     "path": "ikony/ikona-odpovednost-bila.webp",
+     "label": "WebP bílá"
+    }
+   ]
+  },
+  {
+   "section": "ikony",
+   "slug": "provozni-ikony",
+   "title": "Provozní ikony",
+   "description": "Společné pro celou skupinu KOSTKA: telefon, e-mail, adresa, web, dokument a dál. Bez závorky, tah 2 px. „Dál“ ukazuje pravá závorka, šipky se nepoužívají.",
+   "specs": "SVG 24 × 24 px",
+   "tags": "SVG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "ikony/provozni-telefon.svg",
+     "label": "SVG Telefon"
+    },
+    {
+     "path": "ikony/provozni-e-mail.svg",
+     "label": "SVG E-mail"
+    },
+    {
+     "path": "ikony/provozni-adresa.svg",
+     "label": "SVG Adresa"
+    },
+    {
+     "path": "ikony/provozni-web.svg",
+     "label": "SVG Web"
+    },
+    {
+     "path": "ikony/provozni-dokument.svg",
+     "label": "SVG Dokument"
+    },
+    {
+     "path": "ikony/provozni-dal.svg",
+     "label": "SVG Dál"
+    },
+    {
+     "path": "ikony/provozni-telefon.webp",
+     "label": "WebP Telefon"
+    },
+    {
+     "path": "ikony/provozni-e-mail.webp",
+     "label": "WebP E-mail"
+    },
+    {
+     "path": "ikony/provozni-adresa.webp",
+     "label": "WebP Adresa"
+    },
+    {
+     "path": "ikony/provozni-web.webp",
+     "label": "WebP Web"
+    },
+    {
+     "path": "ikony/provozni-dokument.webp",
+     "label": "WebP Dokument"
+    },
+    {
+     "path": "ikony/provozni-dal.webp",
+     "label": "WebP Dál"
+    },
+    {
+     "path": "nahledy/nahled-provozni-ikony.svg",
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "section": "web",
+   "slug": "favicon",
+   "title": "Ikona webu (favicon)",
+   "description": "Černý symbol holdingu na bílé pro ikonu webu a aplikace.",
+   "specs": "PNG 512 × 512 px",
+   "tags": "PNG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "web/favicon-512.png",
+     "label": "PNG 512 px"
+    },
+    {
+     "path": "web/favicon-512.webp",
+     "label": "WebP 512 px"
+    }
+   ]
+  },
+  {
+   "section": "web",
+   "slug": "rada-kosticek",
+   "title": "Řada kostiček",
+   "description": "Podpis skupiny: v pásech kapitol, na obálkách, v patičkách webů firem a v e-mailovém podpisu. Vždy všechny čtyři, v pořadí stav, development, plus, invest, strana a mezera stejné. Strana kostičky nejméně 1 mm nebo 4 px.",
+   "specs": "SVG, PNG 2048 × 293 px · barevná, černá, bílá",
+   "tags": "SVG, PNG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "web/rada-kosticek-barevna.svg",
+     "label": "SVG · barevná"
+    },
+    {
+     "path": "web/rada-kosticek-barevna.png",
+     "label": "PNG · barevná"
+    },
+    {
+     "path": "web/rada-kosticek-barevna.webp",
+     "label": "WebP · barevná"
+    },
+    {
+     "path": "web/rada-kosticek-cerna.svg",
+     "label": "SVG · černá"
+    },
+    {
+     "path": "web/rada-kosticek-cerna.png",
+     "label": "PNG · černá"
+    },
+    {
+     "path": "web/rada-kosticek-cerna.webp",
+     "label": "WebP · černá"
+    },
+    {
+     "path": "web/rada-kosticek-bila.svg",
+     "label": "SVG · bílá"
+    },
+    {
+     "path": "web/rada-kosticek-bila.png",
+     "label": "PNG · bílá"
+    },
+    {
+     "path": "web/rada-kosticek-bila.webp",
+     "label": "WebP · bílá"
+    }
+   ]
+  },
+  {
+   "section": "web",
+   "slug": "ilustrace-kostka-skupiny",
+   "title": "Kostka skupiny (Development v KOSTCE)",
+   "description": "Ilustrace systému KOSTKA: nahoře čtyři kostky firem, dole bílé kostky holdingu a malé šedé kostky projektových společností. Pro investory, web holdingu a prezentace, na materiálech jednotlivých firem se nepoužívá.",
+   "specs": "SVG, PNG 1790 × 2048 px s průhledností",
+   "tags": "SVG, PNG",
+   "preview_bg": "#F3F4EE",
+   "files": [
+    {
+     "path": "web/kostka-skupiny.svg",
+     "label": "SVG"
+    },
+    {
+     "path": "web/kostka-skupiny.png",
+     "label": "PNG"
+    },
+    {
+     "path": "web/kostka-skupiny.webp",
+     "label": "WebP"
+    }
+   ]
+  },
+  {
+   "section": "site",
+   "slug": "profilovy-obrazek",
+   "title": "Profilový obrázek",
+   "description": "Bílý symbol na černé pro profily na sociálních sítích. Symbol zabírá 46 % průměru, aby ho kruhový ořez nezasáhl.",
+   "specs": "PNG 400 × 400 px",
+   "tags": "PNG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "site/profilovy-obrazek-400.png",
+     "label": "PNG 400 px"
+    },
+    {
+     "path": "site/profilovy-obrazek-400.webp",
+     "label": "WebP 400 px"
+    }
+   ]
+  },
+  {
+   "section": "kancelar",
+   "slug": "emailovy-podpis",
+   "title": "E-mailový podpis",
+   "description": "HTML pro Outlook a webovou poštu a logo do podpisu (PNG ve dvojnásobném rozlišení, na web na adresu kostka-holding.cz/wp-content/uploads/podpis/). Písmo Arial, řádek skupiny s kostičkami, bez bankovního účtu.",
+   "specs": "šířka 560 px, logo 130 × 45 px",
+   "tags": "HTML, PNG",
+   "preview_bg": "#FFFFFF",
+   "files": [
+    {
+     "path": "kancelar/podpis-kostka-holding.html",
+     "label": "HTML"
+    },
+    {
+     "path": "kancelar/logo-podpis.png",
+     "label": "Logo do podpisu PNG"
+    },
+    {
+     "path": "nahledy/nahled-emailovy-podpis.png",
+     "role": "preview"
+    }
+   ]
+  },
+  {
+   "section": "pravidla",
+   "slug": "pravidla-pouziti",
+   "title": "Brand manuál (PDF)",
+   "description": "Kompletní brand manuál KOSTKA holding 1.0: značka a systém KOSTKA, logo, barvy, písmo, ikony, grafické prvky, vizualizace, tiskoviny, investorská prezentace, bannery, sociální sítě a pravidla pro materiály skupiny.",
+   "specs": "A4 na šířku · 30 stran",
+   "tags": "PDF",
+   "required": true,
+   "preview_bg": "#F3F4EE",
+   "files": [
+    {
+     "path": "manual/brand-manual-kostka-holding.pdf",
+     "label": "PDF"
+    },
+    {
+     "path": "nahledy/nahled-manual.png",
+     "role": "preview"
+    }
+   ]
+  }
+ ],
+ "prune_empty": true
+}
